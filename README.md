@@ -159,4 +159,9 @@ Now call your Exotel number from a phone.
 - Check terminal logs for JSON event errors.
 - Ensure firewall/network allows stable WebSocket connection.
 - Ensure Exotel flow is published after URL change.
+## Collaboration
+
+This project was created in collaboration with [Superteams.ai](https://superteams.ai).
+
+The collaboration involved contributing technical content, sharing insights, and building projects/blogs focused on learning, innovation, and community engagement in the tech ecosystem.
 
